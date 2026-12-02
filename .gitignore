@@ -1,0 +1,18 @@
+# Environment & Secrets
+.env
+.env.local
+backend/.env
+frontend/.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.db
+*.sqlite3
+backend/uploads/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+.DS_Store
